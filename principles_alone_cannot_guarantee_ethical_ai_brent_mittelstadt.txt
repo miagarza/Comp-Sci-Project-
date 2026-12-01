@@ -1,0 +1,52 @@
+Principles alone cannot guarantee ethical AI
+Author: Brent Mittelstadt
+Publication: Nature Machine Intelligence 1, 501-507 (2019) | Published: 04 November 2019
+DOI: https://doi.org/10.1038/s42256-019-0114-4
+
+Abstract
+Artificial intelligence (AI) ethics is now a global topic of discussion in academic and policy circles. At least 84 public-private initiatives have produced statements describing high-level principles, values and other tenets to guide the ethical development, deployment and governance of AI. According to recent meta-analyses, AI ethics has seemingly converged on a set of principles that closely resemble the four classic principles of medical ethics. Despite the initial credibility granted to a principled approach to AI ethics by the connection to principles in medical ethics, there are reasons to be concerned about its future impact on AI development and governance. Significant differences exist between medicine and AI development that suggest a principled approach for the latter may not enjoy success comparable to the former. Compared to medicine, AI development lacks (1) common aims and fiduciary duties, (2) professional history and norms, (3) proven methods to translate principles into practice, and (4) robust legal and professional accountability mechanisms. These differences suggest we should not yet celebrate consensus around high-level principles that hide deep political and normative disagreement.
+
+Main
+Over the past several years, at least 84 public-private AI ethics initiatives have published reports describing high-level ethical principles, tenets, or values. Critics characterize many industry-led initiatives as mere virtue-signalling intended to delay regulation and pre-emptively focus debate on abstract problems and technical solutions.
+
+Comparisons have been drawn between AI ethics and medical ethics ('principlism'—respect for human autonomy, prevention of harm/non-maleficence, beneficence, and justice, plus explicability as proposed by the OECD and EU HLEG). However, critical differences between medicine and AI development suggest principlism will have limited impact on AI design and governance.
+
+The challenges of a principled approach to AI ethics
+Four characteristics of AI development suggest a principled approach may have limited impact:
+
+1. Common aims and fiduciary duties
+Medicine is guided by a common aim: promoting the health and well-being of the patient, forming a 'moral community' with fiduciary duties enforced through sanctions and self-governance. In contrast, AI is largely developed by the private sector where developers face commercial pressures to cut costs and maximize shareholder profit. AI development is not a formal profession, lacks fiduciary duties toward data subjects and users, and operates without a unified regulatory framework granting primacy to public interests. Relying on developers' personal moral convictions or fear of reputational damage is unacceptable.
+
+2. Professional history and norms
+Medicine benefits from centuries of shared professional culture and historical lessons (Hippocratic Oath, Declaration of Helsinki, Nuremberg Code, Belmont Report) that inform detailed codes of conduct (e.g., AMA Code of Medical Ethics). AI development lacks a homogeneous professional culture, comes from varied disciplines, and has not experienced comparable transformative ethical codification. Software engineering lacks licensure and a legal standard of care, and existing codes (IEEE, ACM) remain short and theoretical. Furthermore, AI systems are built by large distributed teams, are opaque, and their harms are often distant and continuous rather than immediate and physical, obscuring individual responsibility. High-level principles rely on 'essentially contested concepts' (such as fairness and dignity) whose conflicting political and philosophical interpretations only emerge when tested in practice.
+
+3. Methods to translate principles in practice
+Medicine translates high-level principles into clinical practice through ethics review committees, accreditation, licensing, institutional policies, and case precedents. AI development lacks empirically proven methods to translate high-level principles into mid-level norms and low-level technical requirements. There is no universal hierarchy to resolve conflicts between competing principles. While academic methods like value-sensitive design and participatory design exist, they are procedural rather than functional and are often discarded in commercial settings where ethics adds cost and slows development.
+
+4. Legal and professional accountability
+Medicine enforces standards via malpractice law, licensing boards, and the threat of losing one's licence to practice. AI development lacks comparable legal or professional accountability mechanisms. Empirical studies show that codes of ethics (such as the ACM code) have little effect on day-to-day decision-making unless embedded in organizational culture and actively enforced. Professional bodies like IEEE and ACM cannot revoke a practitioner's ability to work. Without punitive mechanisms and governance bodies, self-regulatory codes risk providing false assurances of trustworthy AI.
+
+Box 1: Characteristics of a formal profession
+1. Specialized education and training
+2. Commitment to public service
+3. Higher standard of care
+4. Enforcement and self-governance
+5. Licensing
+
+Where should AI ethics go from here?
+We must hesitate to celebrate consensus around high-level principles that hide deep political and normative disagreement. Five recommendations are proposed:
+- Clearly define sustainable pathways to impact: Establish binding, visible accountability structures, inclusive design requirements, transparent ethical review, model/dataset documentation, and independent ethical auditing.
+- Support bottom-up AI ethics in the private sector: Complement top-down principles with bottom-up case studies of production AI systems in commercial settings to build sector-specific guidelines and empirical knowledge.
+- License developers of high-risk AI: Formally establish AI development as a licensed profession, starting with developers of high-risk or public-sector systems (e.g., facial recognition for policing).
+- Shift from professional ethics to organizational ethics: Move focus away from individual developer transgressions toward the accountability of businesses, institutions, and underlying business models.
+- Pursue ethics as a process, not technological solutionism: Reject the idea that complex normative and political questions can be solved purely through technical fixes or computable metrics. Ethics is an ongoing deliberative process, not a destination.
+
+Box 2: Key questions to assess AI ethics value and principle statements
+1. Who wrote it, and how?
+2. Who is it intended for, and what is its purpose?
+3. Why should I follow it?
+4. How do I follow or implement it?
+5. How should I resolve conflicting interpretations of essentially contested concepts?
+6. How will you know I am following it?
+7. What happens if I fail to follow it?
+8. How can I raise disagreements or questions for clarification?

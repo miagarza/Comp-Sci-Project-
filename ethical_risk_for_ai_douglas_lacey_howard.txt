@@ -1,0 +1,75 @@
+Ethical risk for AI
+Authors: David M. Douglas, Justine Lacey & David Howard
+Publication: AI and Ethics, Volume 5, pages 2189-2203 (2025) | Published: 08 August 2024
+DOI: https://doi.org/10.1007/s43681-024-00549-9
+
+Abstract
+The term 'ethical risk' often appears in discussions about the responsible development and deployment of artificial intelligence (AI). However, ethical risk remains inconsistently defined in this context, obscuring what distinguishes it from other forms of risk, such as social, reputational or legal risk, for example. In this paper we present a definition of ethical risk for AI as being any risk associated with an AI that may cause stakeholders to fail one or more of their ethical responsibilities towards other stakeholders. To support our definition, we describe how stakeholders have role responsibilities that follow from their relationship with the AI, and that these responsibilities are towards other stakeholders associated with the AI. We discuss how stakeholders may differ in their ability to make decisions about an AI, their exposure to risk, and whether they or others may benefit from these risks. Stakeholders without the ability to make decisions about the risks associated with an AI and how it is used are dependent on other stakeholders with this ability. This relationship places those who depend on decision-making stakeholders at ethical risk of being dominated by them. The decision-making stakeholder is ethically responsible for the risks their decisions about the AI impose on those affected by them. We illustrate our account of ethical risk for AI with two examples: AI-designed attachments for surgical robots that are optimised for treating specific patients, and self-driving 'robotaxis' that carry passengers on public roads.
+
+1 Introduction
+As artificial intelligence (AI) and machine learning (ML) applications have become widespread, the risks associated with these systems have also become a topic of widespread interest. In this paper we present a new account of ethical risk for AI. We argue that an ethical risk for an AI system is any risk associated with it that may cause stakeholders in the system to fail one or more of their ethical responsibilities towards other stakeholders. By 'stakeholders', we refer to the human agents (or groups of human agents) who may affect an AI system, or be affected by how others use it. Further to this, a stakeholder can also be at ethical risk from an AI system if they are dependent on another stakeholder who makes decisions about some characteristic of that AI system that may affect them in a way that means they can be wronged or harmed by the decision-maker's failure to fulfil their ethical responsibilities towards them.
+
+To support this account, we bring together concepts from the philosophy of technology (AI as sociotechnical systems), ethical responsibility (obligation, accountability, blameworthiness), ethics of risk (decision-makers, beneficiaries, risk-exposed), and republican political theory (domination). Emphasising the relationships between stakeholders helps avoid incurring 'ethical debt' in AI.
+
+2 The problem of AI for ethical risk
+Blackman [6] lists physical harm, mental harm, autonomy (privacy violations), trustworthiness and respect, relationships and social cohesion, social justice and fairness, and unintended consequences as categories of ethical risk. AI characteristics contributing to these risks include:
+- Opaqueness ('black boxes') in ML.
+- Physical control in robotic systems (e.g., autonomous vehicles).
+- Implicit and explicit biases in training data.
+- 'Responsibility gaps' in automated decision-making.
+- Lack of information provided to subjects for self-advocacy.
+- Engagement optimization creating 'echo chambers' and radicalization.
+
+Existing definitions in business ethics (e.g., Rotta [20]), legislation (EU AI Act [21]), and technical standards (IEEE Standard 7000 [23], BSI BS8611-2016 [24]) often focus either on compliance/reputation or consequentialist harms. However, deontological ethics emphasizes ethical wrongs (actions undermining intrinsic goods or rights regardless of whether harm occurs). Equating harms with wrongs obscures cases where they do not overlap (e.g., moral deskilling or power imbalances). Ethical risk should cover both ethical harms and ethical wrongs.
+
+3 Ethical responsibility and ethical risk
+Descriptive forms of responsibility include causal responsibility, role responsibility, responsibility-as-authority, and responsibility-as-capacity (moral agency). Normative forms of responsibility include:
+- Obligation: duties to ensure a stated action/situation occurs in the future (forward-looking).
+- Accountability: responsibility to explain why a certain action occurred (backward- and forward-looking).
+- Blameworthiness: whether an agent may be morally rebuked for an action.
+- Liability: duty to compensate those affected (distinguished into moral liability and legal liability).
+
+Assuming only human persons possess moral agency (and AI systems possess only causal responsibility), human stakeholders bear the normative responsibilities. Because ML models develop their own algorithms from training data, developers have less direct control than in traditional software, contributing to four varieties of responsibility gaps (Santoni de Sio & Mecacci [14]): culpability gaps, moral accountability gaps, public accountability gaps, and active responsibility gaps.
+
+Despite reduced control, developers still have control over risk mitigation and regulatory compliance. We define ethical risk for AI as the possibility that a stakeholder connected to that AI system may fail to fulfil one or more of their ethical responsibilities towards another stakeholder.
+
+Two illustrative examples:
+1. Bespoke surgical tools: A generative AI system designs attachments for surgical robots optimised for a specific patient and operation.
+2. Robotaxis: Self-driving cars operated as a suburban taxi service without passenger intervention.
+
+4 AI as sociotechnical systems
+Sociotechnical systems consist of technical artifacts (hardware/software), human agents (stakeholders), institutions (laws, social norms, professional codes), artificial agents (the operating AI), and technical norms (rules encoded in or learned by the AI).
+
+Stakeholder classes include:
+- Accident and Incident Investigators
+- Data-Preparers
+- Data-Subjects
+- Developers/Service Providers
+- End-Users (direct users directly affected, e.g., surgeons, robotaxi passengers)
+- Expert Users (direct users indirectly affected, e.g., radiologists providing scans)
+- Insurers
+- Prediction-Recipients (directly affected non-users, e.g., surgical patients, 3D-printing fabricators, pedestrians/other road users)
+- Regulatory Agencies
+
+Stakeholders hold general ethical responsibilities (from moral agency) and role responsibilities (from occupational or social roles).
+
+5 Stakeholders and risk roles
+Any risk involves three roles: beneficiary, decision-maker, and risk-exposed. The decision-maker holds ethical responsibilities (obligation, accountability, blameworthiness, moral liability) toward beneficiaries and the risk-exposed.
+- In the surgical tool example, surgeons are accountable to patients, and AI developers are accountable to surgeons, patients, fabricators, radiologists, and regulators. Surgeons and developers can be blameworthy if they fail to mitigate foreseeable risks (e.g., failing to verify scans or tool fitness).
+- In the robotaxi example, developers are accountable to passengers, other road users, and regulators, and may be blameworthy/liable if an accident was reasonably foreseeable and unmitigated.
+
+6 Risk relationships and dependency
+Based on Wolff [64], relationships between decision-makers, beneficiaries, and risk-exposed include:
+- Individualism: Single party holds all three roles.
+- Paternalism: One party is beneficiary and risk-exposed; another is decision-maker (e.g., AI developer decides risks for surgeons/patients or robotaxi passengers).
+- Guarantor (Inverse Paternalism): Decision-maker is also risk-exposed, while another is beneficiary (e.g., Microsoft's Copilot Copyright Commitment indemnifying users).
+- Negative Externality: Decision-maker is beneficiary, while another party is risk-exposed, creating a 'moral hazard' (e.g., surgical AI developer benefits while 3D-printing fabricator is exposed to risk of flawed designs).
+- Adjudicatory: Decision-maker distributes benefits and risks without being either (e.g., regulators).
+
+7 Risk relationships and ethical responsibilities
+In republican political theory (Lovett [67]), domination is arbitrary power over others—power not externally constrained by effective, commonly known rules, procedures, or goals. Maheshwari and Nyholm [69] define 'dominating risk impositions' where a decision-maker imposes arbitrary risks on dependent, risk-exposed parties.
+- Robotaxis: Passengers are in a non-dominating dependency relationship because they choose to ride and developers are accountable to them. However, pedestrians and other road users are in a dominating risk relationship because they cannot prevent robotaxis from operating on public roads and have no say in the AI's risk decisions beyond traffic laws.
+- Preventing Domination: The decision-maker's forward-looking obligations (to mitigate risk) and backward-looking responsibilities (accountability and blameworthiness) serve as the constraints that prevent dependency relationships from becoming relationships of domination. Failing to meet these obligations means the decision-maker dominates the dependent stakeholders.
+
+8 Conclusion
+Defining ethical risk for AI as the possibility that a stakeholder connected to an AI system may fail to fulfil one or more of their ethical responsibilities to other stakeholders clarifies stakeholder connections, dependency relationships, and risk exposure. Recognising these ethical risks before deployment prevents foreseeable harms and wrongs, benefiting all stakeholders.

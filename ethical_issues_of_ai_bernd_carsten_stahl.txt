@@ -1,0 +1,106 @@
+Ethical Issues of AI
+Author: Bernd Carsten Stahl
+Publication: Artificial Intelligence for a Better Future, SpringerBriefs in Research and Innovation Governance, pp 35-53 | First Online: 18 March 2021
+DOI: https://doi.org/10.1007/978-3-030-69978-9_4
+
+Abstract
+This chapter discusses the ethical issues that are raised by the development, deployment and use of AI. It starts with a review of the (ethical) benefits of AI and then presents the findings of the SHERPA project, which used case studies and a Delphi study to identify what people perceived to be ethical issues. These are discussed using the categorisation of AI technologies introduced earlier. Detailed accounts are given of ethical issues arising from machine learning, from artificial general intelligence and from broader socio-technical systems that incorporate AI.
+
+4.1 Ethical Benefits of AI
+When we speak of ethical issues of AI, there tends to be an implicit assumption that we are speaking of morally bad things. However, it is worth highlighting that AI promises numerous benefits. Many AI policy documents focus on the economic benefits of AI that are expected to arise from higher levels of efficiency and productivity. These are ethical values insofar as they promise higher levels of wealth and wellbeing that will allow people to live better lives and can thus be conducive to or even necessary for human flourishing. The EU's High-Level Expert Group on AI (2019: 4) states: "AI is not an end in itself, but rather a promising means to increase human flourishing, thereby enhancing individual and societal well-being and the common good, as well as bringing progress and innovation."
+
+AI offers several other technical capabilities that can have immediate ethical benefits. The International Risk Governance Center (2018) names AI's analytical prowess, i.e. the ability to analyse quantities and sources of data that humans simply cannot process. AI can link data, find patterns and yield outcomes across domains and geographic boundaries. AI can be more consistent than humans, quickly adapt to changing inputs and free humans from tedious or repetitive tasks. For instance, reducing commuting times or increasing the effectiveness of email spam filters are two everyday examples of where AI can make the life of busy professionals easier (Faggella 2020).
+
+In addition to incidental ethical benefits, there are increasing attempts to utilise AI specifically for ethical purposes under the heading of "AI for Good" (Berendt 2019). One can observe two different approaches to identifying the ethical goods that AI would have to promote to count as AI for Good: substantive goods and procedures to achieve them. Substantive goods are those practical outcomes that are universally, or at least very broadly, accepted to be good, such as the UN's Sustainable Development Goals (SDGs) (Griggs et al. 2013) and human rights (Latonero 2018).
+
+4.2 Empirical Accounts of Ethical Issues of AI
+In this book and the SHERPA project that underpins much of the argument, the aim was to go beyond literature reviews and find out empirically what people have in mind when they speak of the ethical issues of AI. Ten case studies and the open-ended first stage of a Delphi study were conducted.
+
+The ten case studies covered the following social domains:
+- employee monitoring and administration
+- government
+- agriculture
+- sustainable development
+- science
+- insurance
+- energy and utilities
+- communications, media and entertainment
+- retail and wholesale trade
+- manufacturing and natural resources
+
+For each case a minimum of two organisational members were interviewed (42 individuals in total). The first round of the Delphi Study sent out to 250 experts yielded 41 usable responses to the question: "What do you think are the three most important ethical or human rights issues raised by AI and/or big data?"
+
+Combined findings identified 39 ethical issues:
+1. Cost to innovation
+2. Harm to physical integrity
+3. Lack of access to public services
+4. Lack of trust
+5. "Awakening" of AI
+6. Security problems
+7. Lack of quality data
+8. Disappearance of jobs
+9. Power asymmetries
+10. Negative impact on health
+11. Problems of integrity
+12. Lack of accuracy of data
+13. Lack of privacy
+14. Lack of transparency
+15. Potential for military use
+16. Lack of informed consent
+17. Bias and discrimination
+18. Unfairness
+19. Unequal power relations
+20. Misuse of personal data
+21. Negative impact on justice system
+22. Negative impact on democracy
+23. Potential for criminal and malicious use
+24. Loss of freedom and individual autonomy
+25. Contested ownership of data
+26. Reduction of human contact
+27. Problems of control and use of data and systems
+28. Lack of accuracy of predictive recommendations
+29. Lack of accuracy of non-individual recommendations
+30. Concentration of economic power
+31. Violation of fundamental human rights in supply chain
+32. Violation of fundamental human rights of end users
+33. Unintended, unforeseeable adverse impacts
+34. Prioritisation of the "wrong" problems
+35. Negative impact on vulnerable groups
+36. Lack of accountability and liability
+37. Negative impact on environment
+38. Loss of human decision-making
+39. Lack of access to and freedom of information
+
+I distinguish three different sets of ethical issues: those arising from machine learning, general issues related to living in a digital world, and metaphysical issues.
+
+4.3 Ethical Issues Arising from Machine Learning
+Many of the machine learning techniques that led to the current success of AI are based on artificial neural networks. The features of these approaches that give rise to ethical concerns are opacity, unpredictability and the need for large datasets to train the technologies.
+
+Developer, Deployer and User: Most current AI policy work distinguishes between developers (technical experts who build the system), deployers (those who decide its use and control risks/benefits), and users (those benefiting from the services).
+
+- Privacy and data protection: Machine learning needs large data sets for training purposes. AI's ability to detect patterns may pose privacy risks even where no direct access to personal data is possible (e.g. Jernigan and Mistree 2009 identifying sexual orientation from Facebook friendships), and allows re-identification of anonymised personal data. AI may also generate emotional personal data.
+- Data security: AI systems may be subject to new types of security vulnerabilities, such as model poisoning attacks (Jagielski et al. 2018), and can be used for vulnerability detection and exploitation.
+- Reliability: Opacity and unpredictability mean traditional deterministic testing regimes may not be applicable. Outputs depend on training data quality, and research performance does not guarantee clinical or real-world performance.
+- Transparency: Machine learning systems are not transparent, further limited by commercial confidentiality. Lack of transparency raises questions of accountability and makes it difficult to recognise bias and discrimination.
+- Bias and discrimination: Machine learning can reproduce existing biases (e.g., gender bias in recruitment, racial bias in probation processes), infringing on the human right to equality and non-discrimination.
+- Safety: Particularly critical in systems that interact directly with the physical world, such as autonomous vehicles or critical healthcare provision.
+
+4.4 General Issues Related to Living in a Digital World
+This second set of issues relates to "AI as converging socio-technical systems" characterized by autonomy, social impact, and manipulation.
+- Economy and Employment: Potential to create a new wave of automation replacing jobs, increasingly imperiling the income of middle-class professionals (Boden 2018).
+- Concentration of Economic and Political Power: Reliance on massive computing resources and data exacerbates concentration among big tech companies. Zuboff's (2019) concept of "surveillance capitalism" captures how large companies exploit user data expropriated without compensation, structuring the space of action of individuals and reducing autonomous choices.
+- Access to Justice and Digital Divide: Predictive policing and criminal probation AI can broaden existing biases. AI can exacerbate digital divides between countries, genders, ages, and rural/urban areas.
+- Freedom and Autonomy: AI shapes the space of possible action by providing or withdrawing access to information (e.g., search engines structuring perception of reality, or smart city systems steering visitor routes), subtly reducing individual autonomy.
+- Power Asymmetries and Democracy: Economic dominance and manipulation can jeopardize democratic principles (e.g., Facebook and Cambridge Analytica scandal).
+- Autonomous Weapons and Care Technologies: Autonomous weapons raise practical, political, and fundamental moral questions about machines taking human lives. Robotic care systems raise concerns about replacing human contact.
+- Environment: AI requires large amounts of computational resources and energy, creating negative environmental impacts alongside potential efficiency gains.
+
+4.5 Metaphysical Issues
+Metaphysical issues are linked to fundamental aspects of reality, the nature of being, and humanity, mostly related to artificial general intelligence (AGI) or good old-fashioned AI (GOFAI). While AGI does not currently exist and progress is slow, these questions force clearer reflection on autonomy, responsibility, and the role of technology.
+
+- Singularity and Super-intelligence: The techno-optimistic/pessimistic idea of an intelligence explosion (Kurzweil 2006; Bostrom 2016) leading to conscious machines.
+- Moral Responsibility and Moral Turing Test: Can we hold AIs morally responsible? Turing's imitation game inspired the "moral Turing test," though a machine passing the Turing test could likely pass a moral one without genuine moral agency.
+- The Trolley Problem: Devised by Philippa Foot (1978) to show limitations of utilitarianism, often misapplied to autonomous vehicles; it can be resolved through existing standards of human responsibility.
+- The Human Condition and Posthumanism: Humans develop ethics because we are corporeal, vulnerable, mortal beings capable of empathy. Current AI lacks empathy and is not an ethical agent, meaning developers and deployers remain accountable through established liability mechanisms. However, human-machine combinations (e.g., AI-supported brain-computer interfaces) raise posthumanist questions about how we ascribe agency and responsibility.
+
+Ordering these issues temporally (Baum 2018): machine learning issues are the most immediate, living in a digital world sits in the middle, and metaphysical issues are long-term, perpetual questions.

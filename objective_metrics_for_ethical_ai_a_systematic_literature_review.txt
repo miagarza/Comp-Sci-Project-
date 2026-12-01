@@ -1,0 +1,114 @@
+Objective metrics for ethical AI: a systematic literature review
+Authors: Guilherme Palumbo, Davide Carneiro & Victor Alves
+Publication: International Journal of Data Science and Analytics, Volume 20, pages 247-267 (2025) | Published: 13 April 2024
+DOI: https://doi.org/10.1007/s41060-024-00541-w
+
+Abstract
+The field of AI Ethics has recently gained considerable attention, yet much of the existing academic research lacks practical and objective contributions for the development of ethical AI systems. This systematic literature review aims to identify and map objective metrics documented in literature between January 2018 and June 2023, specifically focusing on the ethical principles outlined in the Ethics Guidelines for Trustworthy AI. The review was based on 66 articles retrieved from the Scopus and World of Science databases. The articles were categorized based on their alignment with seven ethical principles: Human Agency and Oversight, Technical Robustness and Safety, Privacy and Data Governance, Transparency, Diversity, Non-Discrimination and Fairness, Societal and Environmental Well-being, and Accountability. Of the identified articles, only a minority presented objective metrics to assess AI ethics, with the majority being purely theoretical works. Moreover, existing metrics are primarily concentrating on Diversity, Non-Discrimination and Fairness, with a clear under-representation of the remaining principles. This lack of practical contributions makes it difficult for Data Scientists to devise systems that can be deemed Ethical, or to monitor the alignment of existing systems with current guidelines and legislation. With this work, we lay out the current panorama concerning objective metrics to quantify AI Ethics in Data Science and highlight the areas in which future developments are needed to align Data Science projects with the human values widely posited in the literature.
+
+1 Introduction
+Widespread AI adoption carries significant risks, including racial bias in healthcare risk scores [1], gender bias in recruiting tools [2], and harmful chatbot interactions [3]. Because legislation moves slower than technology, Data Scientists need practical, automated, and objective ethics metrics integrated into the Data Science pipeline (Data Ingestion, Data Processing, Model Training, Model Evaluation, Model Deployment) for continuous real-time "Ethics Observability."
+
+This study uses the seven requirements of the EU High-Level Expert Group on AI (2019) [6]:
+1. Human agency and oversight
+2. Technical robustness and safety
+3. Privacy and data governance
+4. Transparency
+5. Diversity, non-discrimination and fairness
+6. Societal and environmental well-being
+7. Accountability
+
+Checklists, toolkits, or metrics requiring manual human intervention were excluded in favor of quantifiable, automated, technology-agnostic metrics.
+
+2 Research goals and methodology
+Following the PRISMA method, Scopus and Web of Science were searched in June 2023 for papers published between January 2018 and June 2023 using: (TITLE-ABS-KEY(metrics) AND TITLE-ABS-KEY(artificial AND intelligence) AND TITLE-ABS-KEY(ethics)) AND PUBYEAR > 2017.
+- Initial records: 66 (42 Scopus, 24 WoS).
+- After removing 20 duplicates and 1 inaccessible paper: 45 screened.
+- After title/abstract screening: 38 full-text articles assessed.
+- Exclusions: 8 irrelevant, 6 didn't mention need for metrics, 12 mentioned need for metrics but presented none (only checklists/frameworks).
+- Final selection: 12 papers presenting at least one practical, objective ethics metric.
+
+3 Results
+3.1 Literature summarization
+Summaries of the 12 selected studies:
+1. Raji & Buolamwini [26]: Gender Shades audit of commercial facial recognition, measuring subgroup error differences.
+2. Kaul & Soofastaei [10]: Ethical AI in mining across CRISP-DM using fairness metrics (equal opportunity, demographic parity, disparate impact, Theil index).
+3. Kasirzadeh [11]: Feminist political theory critique of purely distributional fairness metrics vs. structural injustice.
+4. Zafar et al. [12]: Diabetic retinopathy screening requiring real-world validation and equal opportunity / equalized odds metrics.
+5. Bae & Xu [13]: Age and gender bias in pedestrian trajectory prediction (BiTraP, SGNet) using MSE, Mann-Whitney U test, Wasserstein distance, and demographic parity.
+6. Kasirzadeh & Clifford [14]: Limitations of fairness metrics (statistical parity, equality of opportunity, counterfactuals) in Data Protection Impact Assessments.
+7. Cortés et al. [16]: RISE methodology for structural interventions in financial lending evaluated with demographic parity, equal opportunity, and equalized odds.
+8. Zhang et al. [18]: Multi-objective evolutionary ensemble learning balancing accuracy and 16 fairness metrics (reduced to 8 representative metrics).
+9. Schedl et al. [19]: Discrepancies between computational fairness metrics (disparate impact, generalized entropy index, statistical parity) and human perception in recommender systems.
+10. Goethals et al. [20]: PreCoF (Predictive Counterfactual Fairness) metric using counterfactual explanations to detect explicit and implicit bias.
+11. Fleisher [22]: Critique of individual fairness (insufficiency of similar treatment, arbiter bias, prior moral judgments, incommensurability).
+12. Wachter et al. [23]: Gap between statistical fairness metrics and EU non-discrimination law, proposing Conditional Demographic Disparity (CDD).
+
+3.2 Ethical principles coverage
+Across the 38 full-text papers:
+- Diversity, Non-Discrimination and Fairness: 24 papers (58%)
+- Transparency: 14 papers (37%)
+- Accountability: 7 papers (18%)
+- Privacy and Data Governance: 6 papers (16%)
+- Societal and Environmental Well-being: 6 papers (16%)
+- Technical Robustness and Safety: 3 papers (8%)
+- Human Agency and Oversight: 2 papers (5%)
+
+Across the 12 papers with actual objective metrics: 100% (all 12) belong exclusively to Diversity, Non-Discrimination and Fairness. Zero objective metrics were found for the other 6 principles.
+
+3.3 Ethics metrics
+33 distinct metric names were identified and clustered into 15 unique objective metrics (using notation $X$ for features, $A$ for sensitive attribute, $Y$ for actual outcome, $\hat{Y}$ for predicted outcome, and $a, b \in A$ for unprivileged and privileged groups):
+
+1. Demographic parity (DP) / Statistical parity / Independence:
+$$DP := P(\hat{Y}=1|A=a) = P(\hat{Y}=1|A=b)$$
+
+2. Equalized odds (EqO): Equality of both TPR and FPR across groups:
+$$EqO := P(\hat{Y}=1|Y=y,A=a) = P(\hat{Y}=1|Y=y,A=b), \quad y \in \{0,1\}$$
+(Includes weaker variant Accuracy Parity: $ACCP := P(\hat{Y}=Y|A=a) = P(\hat{Y}=Y|A=b)$).
+
+3. Equal opportunity (EO) / True positive parity / FNR parity:
+$$EO := P(\hat{Y}=1|Y=1,A=a) = P(\hat{Y}=1|Y=1,A=b)$$
+$$FNRP := P(\hat{Y}=0|Y=1,A=a) = P(\hat{Y}=0|Y=1,A=b)$$
+
+4. Predictive parity (PrP) / Calibration / Sufficiency: Satisfies both PPV parity and NPV parity (as well as FDR parity and FOR parity):
+$$PrP := P(Y=y|\hat{Y}=\hat{y},A=a) = P(Y=y|\hat{Y}=\hat{y},A=b), \quad y \in \{0,1\}$$
+
+5. Counterfactuals (CF): Prediction remains unchanged when sensitive attribute is hypothetically altered:
+$$CF := P(\hat{Y}_{A \leftarrow a}=y|X=x,A=a) = P(\hat{Y}_{A \leftarrow b}=y|X=x,A=a)$$
+
+6. Disparate impact (DI) / Proportional parity / Adverse impact (80% rule):
+$$DI := \frac{P(\hat{Y}=1|A=a)}{P(\hat{Y}=1|A=b)}$$
+
+7. Predictive equality (PrE) / False positive error rate balance:
+$$PrE := P(\hat{Y}=1|Y=0,A=a) = P(\hat{Y}=1|Y=0,A=b)$$
+
+8. Generalized entropy index (GE) & Theil index ($GE(1)$): Measures individual and group inequality:
+$$GE(\alpha) = \frac{1}{n\alpha(\alpha - 1)}\sum_{i=1}^{n} \left[ \left( \frac{y_i}{\bar{y}}\right)^\alpha - 1 \right]$$
+$$GE(1) = \frac{1}{n}\sum_{i=1}^{n} \frac{y_i}{\bar{y}} \ln \left(\frac{y_i}{\bar{y}}\right)$$
+
+9. Average odds difference (AOD): Average difference in FPR and TPR between groups:
+$$AOD := \frac{1}{2} [(FPR_{A=a} - FPR_{A=b}) + (TPR_{A=a} - TPR_{A=b})]$$
+
+10. Error difference (ErrD):
+$$ErrD := P(\hat{Y} \neq Y, A=a) - P(\hat{Y} \neq Y, A=b)$$
+
+11. Error ratio (ErrR):
+$$ErrR := \frac{P(\hat{Y} \neq Y, A=a)}{P(\hat{Y} \neq Y, A=b)}$$
+
+12. False discovery rate ratio (FDRR):
+$$FDRR := \frac{P(Y=0|\hat{Y}=1,A=a)}{P(Y=0|\hat{Y}=1,A=b)}$$
+
+13. False negative rate ratio (FNRR):
+$$FNRR := \frac{P(\hat{Y}=0|Y=1,A=a)}{P(\hat{Y}=0|Y=1,A=b)}$$
+
+14. False omission rate ratio (FORR):
+$$FORR := \frac{P(Y=1|\hat{Y}=0,A=a)}{P(Y=1|\hat{Y}=0,A=b)}$$
+
+15. False positive rate ratio (FPRR):
+$$FPRR := \frac{P(\hat{Y}=1|Y=0,A=a)}{P(\hat{Y}=1|Y=0,A=b)}$$
+
+3.4 Additional information
+Standard ML performance metrics (accuracy, precision, AUC, recall, RMSE, F1-score) and explainability tools (SHAP, LIME) evaluate predictive quality or aid analysis but are not standalone objective ethics metrics.
+
+4 Discussion and 5 Conclusion
+AI Ethics suffers from a severe gap between theory and practice, as well as a heavy imbalance toward Fairness (specifically distributive statistical metrics). Six out of the seven AI-HLEG ethical principles completely lack objective, automated metrics in the reviewed literature. Future work must focus on developing and implementing open-source software libraries containing automated metrics across all seven principles to enable real-time ethical observability in Data Science pipelines.

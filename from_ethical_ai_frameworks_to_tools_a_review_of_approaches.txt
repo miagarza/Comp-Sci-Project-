@@ -1,0 +1,87 @@
+From ethical AI frameworks to tools: a review of approaches
+Author: Erich Prem
+Publication: AI and Ethics, Volume 3, pages 699-716 (2023) | Published: 09 February 2023
+DOI: https://doi.org/10.1007/s43681-023-00258-9
+
+Abstract
+In reaction to concerns about a broad range of potential ethical issues, dozens of proposals for addressing ethical aspects of artificial intelligence (AI) have been published. However, many of them are too abstract for being easily translated into concrete designs for AI systems. The various proposed ethical frameworks can be considered an instance of principlism that is similar to that found in medical ethics. Given their general nature, principles do not say how they should be applied in a particular context. Hence, a broad range of approaches, methods, and tools have been proposed for addressing ethical concerns of AI systems. This paper presents a systematic analysis of more than 100 frameworks, process models, and proposed remedies and tools for helping to make the necessary shift from principles to implementation, expanding on the work of Morley and colleagues. This analysis confirms a strong focus of proposed approaches on only a few ethical issues such as explicability, fairness, privacy, and accountability. These issues are often addressed with proposals for software and algorithms. Other, more general ethical issues are mainly addressed with conceptual frameworks, guidelines, or process models. This paper develops a structured list and definitions of approaches, presents a refined segmentation of the AI development process, and suggests areas that will require more attention from researchers and developers.
+
+1 Introduction
+Since the inception of Artificial Intelligence, scholars have debated the potential pitfalls, shortcomings, threats, and negative impacts of AI systems. While frameworks excel in identifying ethical issues, they are less convincing in providing practical recommendations for implementation and practice. Building on the 106 references provided by Morley and colleagues [127], this paper moves from 'what' to 'how' ("the second phase of AI ethics") by providing a systematic analysis of proposed approaches from an operational and implementation perspective.
+
+1.1 Ethical AI frameworks
+Ethical frameworks provide relevant concepts, list principles, and describe rules or remedies. Early work by Richard O. Mason (1986) proposed four ethical issues of the information age: privacy, accuracy, property, and accessibility. Later, the European Commission's High-Level Expert Group (HLEG) identified seven key requirements for Trustworthy AI:
+- Human agency and oversight
+- Technical robustness and safety
+- Privacy and data governance
+- Transparency
+- Diversity, non-discrimination, and fairness
+- Societal and environmental wellbeing
+- Accountability
+
+Meta-analyses by Floridi et al. [115], Hagendorff [119], and Jobin et al. [121] show convergence around core principles (transparency, fairness, non-maleficence, responsibility/accountability, privacy, beneficence, autonomy), yet they remain conceptual without clear implementation steps.
+
+1.2 A focus on principles
+Modern ethical guidelines rely heavily on 'principlism' (originating from the Belmont Report and Beauchamp & Childress in biomedical ethics). However, principlism in AI faces limitations:
+- High-level principles lack context and concrete design constraints.
+- Principles are presented as a non-hierarchical collection that may conflict (e.g., beneficence vs. privacy, or explainability vs. accuracy).
+- Algorithmic specification is difficult (e.g., fairness has many incompatible mathematical definitions).
+- Frameworks often ignore modern collaborative software engineering practices (e.g., large repositories, hundreds of programmers) and post-deployment socio-technical dynamics.
+
+2 The AI system development process
+To capture ethical decision points across the lifecycle, the AI application development process is segmented into nine steps:
+1. Development of the business model and use-case (beneficence and non-maleficence)
+2. System design phase (stakeholder participation and human oversight)
+3. Data creation (ethical data collection, acquisition, integrity)
+4. Data understanding / quality (investigating accuracy and potential biases)
+5. Pre-processing (data presentation, interventions for explicability and bias)
+6. Training (proper model development, interpretability, bias mitigation)
+7. Test and evaluation (checking accuracy, adversarial robustness, auditability data)
+8. Deployment (evaluating real-world impact)
+9. Monitoring (continuous evaluation of societal, democratic, and environmental impact)
+
+3 Approaches, methods, and tools
+3.1 Methodology
+Analyzing 106 references from Morley et al. [127] (excluding 4 unavailable/non-system-level items), 137 approaches and 115 targeted ethical issues were classified via a bootstrapping process based on practicality and implementability.
+
+3.2 Approach definition and findings
+The approaches are grouped into seven main categories:
+1. Summaries: Overviews and introductions; Case studies and examples.
+2. Notions: Frameworks and concepts; Criteria and checklists; Declarations (e.g., datasheets, model cards); Metrics.
+3. Procedures: Process models; Guidelines and codes of practice; Standards (e.g., IEEE P7000).
+4. Code: Algorithmic methods; Design patterns; Software libraries; Software assistants.
+5. Infrastructure: Data sets; Online communities.
+6. Education: Training and tutorial materials.
+7. Ex-post assessments and agreements: Audits; License models.
+
+3.3 Classification by approach
+- Algorithmic methods account for 26% of approaches, conceptual frameworks 18%, and software approaches 12%. Together, code (algorithms and software) accounts for 39% of all approaches.
+
+3.4 Classification by ethical objective addressed
+- 23% address ethical issues at a general level.
+- Over 50% target just three specific issues: privacy (19%), fairness and bias (18%), and explainability (16%).
+- Accountability accounts for 10%, while all remaining issues combined account for only 13%.
+
+3.5 Relations between ethical issues and approaches
+Fairness, explainability, and privacy are predominantly addressed with algorithms and software libraries. Broader topics are addressed via conceptual frameworks and process models.
+
+3.6 Practicability
+Approaches range from abstract principles (broad but hard to implement) to algorithms and software libraries (concrete and ready-to-use, but narrow in scope and requiring high technical expertise). Between these extremes lie checklists, process models, infrastructure (datasets/communities), licenses, and training. Ex-post tools like audits and declarations evaluate systems after completion.
+
+3.7 Ex ante versus ex-post approaches
+- Design phase (ex-ante): Frameworks, libraries, algorithms.
+- Test phase: Audits, metrics.
+- Information about the system (ex-post): Declarations, labels, licenses.
+Mapping to the 9-step process reveals a strong focus on model design/training (steps 2 and 6), with a clear lack of tools for data understanding (step 4), pre-processing (step 5), deployment (step 8), and monitoring (step 9).
+
+4 Discussion
+Technical tools dominate fairness and explicability because engineers frame them as properties of the classifier rather than the broader social context. Viewing fairness from a societal perspective shifts the focus from algorithmic tuning to political/social deliberation, frameworks, and declarations.
+
+4.1 Missing ethical issues
+Rarely addressed issues in current tools include democratic control and governance, existential threats, echo chambers from algorithmic moderation, political abuse of AI, environmental costs, hidden social costs (e.g., clickworking), and private funding of research.
+
+4.2 Missing tools
+Underrepresented tools include ethics councils/boards, practical guides for regulatory compliance (beyond GDPR), consulting/coaching, documented best-practice case studies (unlike medicine), consumer-facing ethical labels, and systematic frameworks for meaningful user consent. Furthermore, tools rarely address how to ethically deploy imperfect systems when unbiased datasets are unfeasible.
+
+4.3 Conclusion
+While ethical frameworks show convergence on principles, technical implementation approaches exhibit massive breadth and variability without a single universal algorithmic solution. Principlism alone cannot achieve ethical AI. Just as medical ethics evolved best practices, committees, guidelines, and regulations, AI ethics requires deeper research into concrete application prototypes, infrastructure, labels, user consent, democratic oversight, and communities of practice.
